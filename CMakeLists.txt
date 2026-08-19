@@ -44,6 +44,7 @@ set(MODULES
     poom_wifi_deauth
     poom_wifi_spam
     poom_air_drums
+    poom_flock_detector
 )
 
 set(COMPONENTS ${MODULES})
@@ -89,6 +90,7 @@ set(POOM_APPLICATION_DIRS
     ${CMAKE_SOURCE_DIR}/applications/poom_wifi_deauth
     ${CMAKE_SOURCE_DIR}/applications/poom_wifi_spam
     ${CMAKE_SOURCE_DIR}/applications/poom_air_drums
+    ${CMAKE_SOURCE_DIR}/applications/poom_flock_detector
 )
 
 set(POOM_DRIVER_DIRS
