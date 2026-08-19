@@ -15,6 +15,7 @@ set(MODULES
 
     # Local modules
     poom_buz_theme
+    poom_flock_core
     poom_fw_update
     poom_sbus
     poom_wifi_attacks
@@ -53,6 +54,7 @@ set(POOM_MODULE_DIRS
     ${CMAKE_SOURCE_DIR}/modules/poom_ble_gatt_client
     ${CMAKE_SOURCE_DIR}/modules/poom_ble_gatt_server
     ${CMAKE_SOURCE_DIR}/modules/poom_buz_theme
+    ${CMAKE_SOURCE_DIR}/modules/poom_flock_core
     ${CMAKE_SOURCE_DIR}/modules/poom_fw_update
     ${CMAKE_SOURCE_DIR}/modules/poom_sbus
     ${CMAKE_SOURCE_DIR}/modules/poom_secrets_store
