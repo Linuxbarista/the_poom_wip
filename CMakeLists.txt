@@ -15,6 +15,7 @@ set(MODULES
 
     # Local modules
     poom_buz_theme
+    poom_flock_core
     poom_fw_update
     poom_sbus
     poom_wifi_attacks
@@ -44,6 +45,7 @@ set(MODULES
     poom_wifi_deauth
     poom_wifi_spam
     poom_air_drums
+    poom_flock_detector
 )
 
 set(COMPONENTS ${MODULES})
@@ -52,6 +54,7 @@ set(POOM_MODULE_DIRS
     ${CMAKE_SOURCE_DIR}/modules/poom_ble_gatt_client
     ${CMAKE_SOURCE_DIR}/modules/poom_ble_gatt_server
     ${CMAKE_SOURCE_DIR}/modules/poom_buz_theme
+    ${CMAKE_SOURCE_DIR}/modules/poom_flock_core
     ${CMAKE_SOURCE_DIR}/modules/poom_fw_update
     ${CMAKE_SOURCE_DIR}/modules/poom_sbus
     ${CMAKE_SOURCE_DIR}/modules/poom_secrets_store
@@ -89,6 +92,7 @@ set(POOM_APPLICATION_DIRS
     ${CMAKE_SOURCE_DIR}/applications/poom_wifi_deauth
     ${CMAKE_SOURCE_DIR}/applications/poom_wifi_spam
     ${CMAKE_SOURCE_DIR}/applications/poom_air_drums
+    ${CMAKE_SOURCE_DIR}/applications/poom_flock_detector
 )
 
 set(POOM_DRIVER_DIRS
